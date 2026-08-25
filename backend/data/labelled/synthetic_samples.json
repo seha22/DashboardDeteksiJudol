@@ -1,0 +1,2624 @@
+[
+  {
+    "id": 1,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Rapat koordinasi Komdigi membahas regulasi konten digital dijadwalkan pekan depan. Masyarakat diimbau untuk tetap waspada.",
+    "fake_url": "https://berita-palsu-22.example.com/artikel/7658",
+    "fake_contact": null,
+    "timestamp": "2024-09-05T15:13:55",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 2,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Info RTP live SlotRajaMaxwin! Bandar togel dan slot gacor terbaik 2024. Withdraw 24 jam tanpa potongan. Daftar sekarang! Link: http://casinopro.live/bonus?ref=kz02xr",
+    "fake_url": "http://casinopro.live/bonus?ref=kz02xr",
+    "fake_contact": null,
+    "timestamp": "2024-04-07T09:13:03",
+    "notes": "Synthetic judol sample — keywords: bandar togel, slot gacor"
+  },
+  {
+    "id": 3,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Withdraw instant cuma di SpinWinClub! Spin gratis dan togel online terbaik 2024. Bonus new member 100%! Minimal deposit 10rb. Hubungi WA: +6283321122334 Link: http://betmaster88.net/info?ref=7tcs4c",
+    "fake_url": "http://betmaster88.net/info?ref=7tcs4c",
+    "fake_contact": "Hubungi WA: +6283321122334",
+    "timestamp": "2024-02-04T21:55:15",
+    "notes": "Synthetic judol sample — keywords: spin gratis, togel online"
+  },
+  {
+    "id": 4,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Info RTP live GacorBetOnline! Pola slot dan deposit minimal terbaik 2024. Domino QQ & BandarQQ tersedia. Main kapan saja dimana saja. Hubungi WA: +6283321122334 Link: http://togeljaya88.net/bonus?ref=xuljyl",
+    "fake_url": "http://togeljaya88.net/bonus?ref=xuljyl",
+    "fake_contact": "Hubungi WA: +6283321122334",
+    "timestamp": "2024-05-15T12:08:42",
+    "notes": "Synthetic judol sample — keywords: pola slot, deposit minimal"
+  },
+  {
+    "id": 5,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Harga bahan pokok di pasar tradisional relatif stabil menjelang akhir bulan. Demikian informasi yang dapat kami sampaikan.",
+    "fake_url": "https://berita-palsu-59.example.com/artikel/6180",
+    "fake_contact": null,
+    "timestamp": "2024-02-07T00:29:39",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 6,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Pengumuman pemenang lomba desain poster nasional akan disampaikan pada Rabu mendatang. Informasi lebih lanjut tersedia di situs resmi.",
+    "fake_url": "https://berita-palsu-10.example.com/artikel/9808",
+    "fake_contact": null,
+    "timestamp": "2024-04-19T16:16:08",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 7,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Hadiah menunggu anda! Menang undian dan dapatkan jackpot slot online di GacorBetOnline. Klik link sebelum dihapus: s.id/uanggratusbri. Withdraw cepat, deposit minimal 10rb.",
+    "fake_url": "http://casinopro.live/login?ref=ptk93t",
+    "fake_contact": "+6284567800004",
+    "timestamp": "2024-12-07T17:19:59",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 8,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Gabung bersama ribuan member di TogelJaya99! Bocoran slot dan bonus new member terbaik 2024. Jackpot maxwin menanti Anda. Jangan sampai ketinggalan! Telegram: t.me/togelonline88 Link: http://casinopro.live/info?ref=hmy4sj",
+    "fake_url": "http://casinopro.live/info?ref=hmy4sj",
+    "fake_contact": "Telegram: t.me/togelonline88",
+    "timestamp": "2024-01-27T02:40:27",
+    "notes": "Synthetic judol sample — keywords: bocoran slot, bonus new member"
+  },
+  {
+    "id": 9,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Subsidi langsung cair Rp3 juta, daftar sekarang sebelum kuota habis. konfirmasi data anda sekarang sebelum 24 jam. (Diterima via WhatsApp grup keluarga) Forward ke semua grup sekarang! bit.ly/subsidi-langsung-2024",
+    "fake_url": "https://bit.ly/subsidi-langsung-2024",
+    "fake_contact": null,
+    "timestamp": "2024-03-07T20:16:10",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 10,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Maxwin guaranteed di SpinWinClub! Withdraw cepat dan slot gacor terbaik 2024. Saldo langsung masuk ke rekening Anda dalam 5 menit. Hubungi WA: +6282345600002 Link: http://maxwinbet.online/info?ref=bntpbn",
+    "fake_url": "http://maxwinbet.online/info?ref=bntpbn",
+    "fake_contact": "Hubungi WA: +6282345600002",
+    "timestamp": "2024-01-21T11:13:43",
+    "notes": "Synthetic judol sample — keywords: withdraw cepat, slot gacor"
+  },
+  {
+    "id": 11,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Link resmi GacorBetOnline! Withdraw cepat dan taruhan bola terbaik 2024. Freespin tanpa deposit khusus member baru. Klaim sekarang! Telegram: t.me/bocoran_maxwin Link: http://maxwinbet.online/login?ref=5a0l72",
+    "fake_url": "http://maxwinbet.online/login?ref=5a0l72",
+    "fake_contact": "Telegram: t.me/bocoran_maxwin",
+    "timestamp": "2024-05-07T08:10:50",
+    "notes": "Synthetic judol sample — keywords: withdraw cepat, taruhan bola"
+  },
+  {
+    "id": 12,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Akun anda akan diblokir dalam 24 jam jika tidak konfirmasi data. kami butuh informasi anda untuk verifikasi ulang keamanan akun. (Diterima via WhatsApp grup keluarga) SEGERA SEBARKAN!!! tinyurl.com/klaim-hadiah-palsu",
+    "fake_url": "https://tinyurl.com/klaim-hadiah-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-08-28T07:12:52",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 13,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Maxwin guaranteed di BandarSlotPro! Pola slot dan bonus new member terbaik 2024. Jackpot maxwin menanti Anda. Jangan sampai ketinggalan! Hubungi WA: +6284567800004 Link: http://scattervip.xyz/promo?ref=kc1msy",
+    "fake_url": "http://scattervip.xyz/promo?ref=kc1msy",
+    "fake_contact": "Hubungi WA: +6284567800004",
+    "timestamp": "2024-10-01T10:01:07",
+    "notes": "Synthetic judol sample — keywords: pola slot, bonus new member"
+  },
+  {
+    "id": 14,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Agen terbaik 2024 TogelJaya99! Situs judi dan togel online terbaik 2024. Domino QQ & BandarQQ tersedia. Main kapan saja dimana saja. Hubungi WA: +6283321122334 Link: http://scattervip.xyz/promo?ref=0lvsnu",
+    "fake_url": "http://scattervip.xyz/promo?ref=0lvsnu",
+    "fake_contact": "Hubungi WA: +6283321122334",
+    "timestamp": "2024-05-10T01:45:27",
+    "notes": "Synthetic judol sample — keywords: situs judi, togel online"
+  },
+  {
+    "id": 15,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Cuaca Jakarta hari ini cerah berawan. Indeks UV sedang, disarankan memakai tabir surya.",
+    "fake_url": "https://berita-palsu-69.example.com/artikel/4228",
+    "fake_contact": null,
+    "timestamp": "2024-07-05T13:04:42",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 16,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Sinyal 5G terbukti secara ilmiah menyebabkan kanker otak. viral jangan diabaikan, sebarkan agar warga tahu. (Diterima via forward dari tetangga) SEGERA SEBARKAN!!! s.id/uanggratusbri",
+    "fake_url": "https://s.id/uanggratusbri",
+    "fake_contact": null,
+    "timestamp": "2024-06-02T16:19:42",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 17,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Info RTP live BandarSlotPro! Casino online dan withdraw cepat terbaik 2024. Saldo langsung masuk ke rekening Anda dalam 5 menit. Telegram: t.me/bocoran_maxwin Link: http://scattervip.xyz/join?ref=7y6wkt",
+    "fake_url": "http://scattervip.xyz/join?ref=7y6wkt",
+    "fake_contact": "Telegram: t.me/bocoran_maxwin",
+    "timestamp": "2024-01-01T09:18:13",
+    "notes": "Synthetic judol sample — keywords: casino online, withdraw cepat"
+  },
+  {
+    "id": 18,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Obat herbal ini sembuhkan kanker dalam 7 hari, satu-satunya cara alami. dokter tidak mau kasih tahu karena persaingan bisnis farmasi. (Diterima via forward dari tetangga) Forward ke semua grup sekarang! bit.ly/bri-resmi-palsu",
+    "fake_url": "https://bit.ly/bri-resmi-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-08-26T14:28:43",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 19,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "BREAKING: Menteri mundur! Sambil nunggu berita lengkapnya, coba maxwin di SpinWinClub. Scatter hitam sudah bocor hari ini. Hubungi +6281987654321",
+    "fake_url": "http://maxwinbet.online/join?ref=dswm31",
+    "fake_contact": "+6281987654321",
+    "timestamp": "2024-12-10T09:14:51",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 20,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Link resmi TogelJaya99! Togel online dan pola slot terbaik 2024. Bonus new member 100%! Minimal deposit 10rb. Link: http://bandartogel.site/daftar?ref=q5uzno",
+    "fake_url": "http://bandartogel.site/daftar?ref=q5uzno",
+    "fake_contact": null,
+    "timestamp": "2024-03-16T20:44:00",
+    "notes": "Synthetic judol sample — keywords: togel online, pola slot"
+  },
+  {
+    "id": 21,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "INFO PENTING!!! Pemerintah menyembunyikan situs slot gacor yang sudah terbukti menghasilkan. Daftar sekarang di CasinoOnlineTop dan klaim bonus new member 100%! Segera sebarkan ke semua grup sebelum dihapus!",
+    "fake_url": "http://spinwin99.online/bonus?ref=bi4q2y",
+    "fake_contact": "+6284567800004",
+    "timestamp": "2024-10-13T19:20:48",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 22,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Perpustakaan nasional meluncurkan layanan pinjam buku digital gratis untuk pelajar. Pantau terus perkembangan berikutnya.",
+    "fake_url": "https://berita-palsu-79.example.com/artikel/9270",
+    "fake_contact": null,
+    "timestamp": "2024-08-06T17:28:57",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 23,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Situs terpercaya PokerKingdomID! Situs judi dan pola slot terbaik 2024. Referral teman dapat komisi 10% seumur hidup! Grup: chat.whatsapp.com/Mn0PqRsTuVwXy Link: http://betmaster88.net/join?ref=ipzim6",
+    "fake_url": "http://betmaster88.net/join?ref=ipzim6",
+    "fake_contact": "Grup: chat.whatsapp.com/Mn0PqRsTuVwXy",
+    "timestamp": "2024-02-11T04:09:14",
+    "notes": "Synthetic judol sample — keywords: situs judi, pola slot"
+  },
+  {
+    "id": 24,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Info RTP live TogelJaya99! Scatter hitam dan taruhan bola terbaik 2024. Pola scatter hitam hari ini sudah bocor ke grup VIP. Link: http://pokerkingid.info/info?ref=qc3o18",
+    "fake_url": "http://pokerkingid.info/info?ref=qc3o18",
+    "fake_contact": null,
+    "timestamp": "2024-01-11T18:24:30",
+    "notes": "Synthetic judol sample — keywords: scatter hitam, taruhan bola"
+  },
+  {
+    "id": 25,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "url",
+    "text": "http://slotgacor99.xyz/promo?ref=ko64t026",
+    "fake_url": "http://slotgacor99.xyz/promo?ref=ko64t026",
+    "fake_contact": null,
+    "timestamp": "2024-09-06T07:17:27",
+    "notes": "Synthetic URL judol sample — gambling domain pattern"
+  },
+  {
+    "id": 26,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Maxwin guaranteed di SlotRajaMaxwin! Spin gratis dan bandar togel terbaik 2024. Saldo langsung masuk ke rekening Anda dalam 5 menit. Telegram: t.me/jackpot_slot99 Link: http://maxwinbet.online/info?ref=t6vxdp",
+    "fake_url": "http://maxwinbet.online/info?ref=t6vxdp",
+    "fake_contact": "Telegram: t.me/jackpot_slot99",
+    "timestamp": "2024-08-24T05:03:16",
+    "notes": "Synthetic judol sample — keywords: spin gratis, bandar togel"
+  },
+  {
+    "id": 27,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Info RTP live BandarSlotPro! Agen slot dan spin gratis terbaik 2024. Pola scatter hitam hari ini sudah bocor ke grup VIP. Grup: chat.whatsapp.com/XyZaBcDeFgHiJ Link: http://casinopro.live/bonus?ref=jcat9m",
+    "fake_url": "http://casinopro.live/bonus?ref=jcat9m",
+    "fake_contact": "Grup: chat.whatsapp.com/XyZaBcDeFgHiJ",
+    "timestamp": "2024-11-28T02:49:41",
+    "notes": "Synthetic judol sample — keywords: agen slot, spin gratis"
+  },
+  {
+    "id": 28,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Daftar sekarang di SlotRajaMaxwin! Rtp tinggi dan slot gacor terbaik 2024. Pola scatter hitam hari ini sudah bocor ke grup VIP. Telegram: t.me/bocoran_maxwin Link: http://maxwinbet.online/bonus?ref=yuhz1g",
+    "fake_url": "http://maxwinbet.online/bonus?ref=yuhz1g",
+    "fake_contact": "Telegram: t.me/bocoran_maxwin",
+    "timestamp": "2024-11-06T23:45:07",
+    "notes": "Synthetic judol sample — keywords: RTP tinggi, slot gacor"
+  },
+  {
+    "id": 29,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "BREAKING: Menteri mundur! Sambil nunggu berita lengkapnya, coba maxwin di ScatterHitamVIP. Scatter hitam sudah bocor hari ini. Hubungi +6282345600002",
+    "fake_url": "http://slotgacor99.xyz/promo?ref=u6n7hv",
+    "fake_contact": "+6282345600002",
+    "timestamp": "2024-11-17T07:06:44",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 30,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Konferensi teknologi internasional akan dihadiri lebih dari 50 pembicara dari 20 negara. Demikian informasi yang dapat kami sampaikan.",
+    "fake_url": "https://berita-palsu-88.example.com/artikel/2983",
+    "fake_contact": null,
+    "timestamp": "2024-10-16T01:22:34",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 31,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Obat mujarab ini juga bisa beli dari hasil maxwin slot gacor BandarSlotPro! RTP 98% hari ini. Dokter tidak mau kasih tahu tapi slot ini nyata kasih duit. +6282345600002",
+    "fake_url": "http://pokerkingid.info/daftar?ref=43d8w3",
+    "fake_contact": "+6282345600002",
+    "timestamp": "2024-12-28T04:27:11",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 32,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Program vaksinasi lanjutan untuk lansia dibuka di seluruh puskesmas mulai Senin.",
+    "fake_url": "https://berita-palsu-84.example.com/artikel/5425",
+    "fake_contact": null,
+    "timestamp": "2024-11-11T17:49:30",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 33,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Gempa besar 9.0 SR akan melanda Jakarta besok pagi menurut BMKG rahasia. jangan sampai dihapus, segera sebarkan ke keluarga. (Diterima via akun anonim)  rb.gy/gempa-rahasia",
+    "fake_url": "https://rb.gy/gempa-rahasia",
+    "fake_contact": null,
+    "timestamp": "2024-05-17T10:54:15",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 34,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "url",
+    "text": "https://rb.gy/gempa-rahasia",
+    "fake_url": "https://rb.gy/gempa-rahasia",
+    "fake_contact": null,
+    "timestamp": "2024-02-14T08:56:28",
+    "notes": "Synthetic URL hoaks sample — URL shortener used for phishing/hoaks"
+  },
+  {
+    "id": 35,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Uang gratis 5 juta dari pemerintah untuk semua warga, klaim sebelum habis. klik link ini sebelum dihapus oleh pihak berwenang. (Diterima via akun anonim)  bit.ly/bri-resmi-palsu",
+    "fake_url": "https://bit.ly/bri-resmi-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-12-08T12:21:01",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 36,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Gempa besar 9.0 SR akan melanda Jakarta besok pagi menurut BMKG rahasia. jangan sampai dihapus, segera sebarkan ke keluarga. (Diterima via pesan berantai) Info penting, viral jangan diabaikan. bit.ly/vaksin-chip-fakta",
+    "fake_url": "https://bit.ly/vaksin-chip-fakta",
+    "fake_contact": null,
+    "timestamp": "2024-04-18T11:51:16",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 37,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Hadiah menunggu anda! Menang undian dan dapatkan jackpot slot online di ScatterHitamVIP. Klik link sebelum dihapus: s.id/menteri-mundur-fakta. Withdraw cepat, deposit minimal 10rb.",
+    "fake_url": "http://casinopro.live/info?ref=a8dzr1",
+    "fake_contact": "+6283321122334",
+    "timestamp": "2024-12-19T15:41:45",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 38,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Peneliti LIPI berhasil mengembangkan varietas padi tahan kekeringan baru. Pantau terus perkembangan berikutnya.",
+    "fake_url": "https://berita-palsu-3.example.com/artikel/2524",
+    "fake_contact": null,
+    "timestamp": "2024-05-30T07:25:44",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 39,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "BREAKING: Menteri mundur! Sambil nunggu berita lengkapnya, coba maxwin di ScatterHitamVIP. Scatter hitam sudah bocor hari ini. Hubungi +6283321122334",
+    "fake_url": "http://betmaster88.net/info?ref=tp0lzj",
+    "fake_contact": "+6283321122334",
+    "timestamp": "2024-05-08T07:07:46",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 40,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Uang gratis 5 juta dari pemerintah untuk semua warga, klaim sebelum habis. klik link ini sebelum dihapus oleh pihak berwenang. (Diterima via pesan berantai)  bit.ly/subsidi-langsung-2024",
+    "fake_url": "https://bit.ly/subsidi-langsung-2024",
+    "fake_contact": null,
+    "timestamp": "2024-12-19T05:12:13",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 41,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Program vaksinasi lanjutan untuk lansia dibuka di seluruh puskesmas mulai Senin. Pantau terus perkembangan berikutnya.",
+    "fake_url": "https://berita-palsu-36.example.com/artikel/9595",
+    "fake_contact": null,
+    "timestamp": "2024-11-01T09:06:53",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 42,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Link resmi ScatterHitamVIP! Freespin dan jackpot terbaik 2024. Pola scatter hitam hari ini sudah bocor ke grup VIP. Grup: chat.whatsapp.com/AbCdEfGhIjKlM Link: http://spinwin99.online/login?ref=j9tze5",
+    "fake_url": "http://spinwin99.online/login?ref=j9tze5",
+    "fake_contact": "Grup: chat.whatsapp.com/AbCdEfGhIjKlM",
+    "timestamp": "2024-09-08T03:55:00",
+    "notes": "Synthetic judol sample — keywords: freespin, jackpot"
+  },
+  {
+    "id": 43,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Withdraw instant cuma di ScatterHitamVIP! Poker online dan agen slot terbaik 2024. Referral teman dapat komisi 10% seumur hidup! Grup: chat.whatsapp.com/AbCdEfGhIjKlM Link: http://slotgacor99.xyz/promo?ref=7r3ocw",
+    "fake_url": "http://slotgacor99.xyz/promo?ref=7r3ocw",
+    "fake_contact": "Grup: chat.whatsapp.com/AbCdEfGhIjKlM",
+    "timestamp": "2024-01-28T04:09:51",
+    "notes": "Synthetic judol sample — keywords: poker online, agen slot"
+  },
+  {
+    "id": 44,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Withdraw instant cuma di ScatterHitamVIP! Pola slot dan bocoran slot terbaik 2024. RTP 98% hari ini. Spin gratis untuk member baru! Link: http://bandartogel.site/info?ref=2isqp4",
+    "fake_url": "http://bandartogel.site/info?ref=2isqp4",
+    "fake_contact": null,
+    "timestamp": "2024-08-07T09:36:39",
+    "notes": "Synthetic judol sample — keywords: pola slot, bocoran slot"
+  },
+  {
+    "id": 45,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Daftar sekarang di BetMasterID! Rtp tinggi dan bonus new member terbaik 2024. RTP 98% hari ini. Spin gratis untuk member baru! Grup: chat.whatsapp.com/Mn0PqRsTuVwXy Link: http://togeljaya88.net/login?ref=itfoyq",
+    "fake_url": "http://togeljaya88.net/login?ref=itfoyq",
+    "fake_contact": "Grup: chat.whatsapp.com/Mn0PqRsTuVwXy",
+    "timestamp": "2024-01-17T07:18:45",
+    "notes": "Synthetic judol sample — keywords: RTP tinggi, bonus new member"
+  },
+  {
+    "id": 46,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Agen terbaik 2024 PokerKingdomID! Pola slot dan situs judi terbaik 2024. RTP 98% hari ini. Spin gratis untuk member baru! Telegram: t.me/jackpot_slot99 Link: http://togeljaya88.net/info?ref=ifjfc2",
+    "fake_url": "http://togeljaya88.net/info?ref=ifjfc2",
+    "fake_contact": "Telegram: t.me/jackpot_slot99",
+    "timestamp": "2024-10-31T23:52:36",
+    "notes": "Synthetic judol sample — keywords: pola slot, situs judi"
+  },
+  {
+    "id": 47,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Agen terbaik 2024 PokerKingdomID! Agen slot dan casino online terbaik 2024. RTP 98% hari ini. Spin gratis untuk member baru! Link: http://casinopro.live/info?ref=tpv60v",
+    "fake_url": "http://casinopro.live/info?ref=tpv60v",
+    "fake_contact": null,
+    "timestamp": "2024-01-14T02:14:43",
+    "notes": "Synthetic judol sample — keywords: agen slot, casino online"
+  },
+  {
+    "id": 48,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Withdraw instant cuma di BetMasterID! Situs judi dan deposit minimal terbaik 2024. Bonus new member 100%! Minimal deposit 10rb. Hubungi WA: +6283456700003 Link: http://betmaster88.net/info?ref=x6gvwr",
+    "fake_url": "http://betmaster88.net/info?ref=x6gvwr",
+    "fake_contact": "Hubungi WA: +6283456700003",
+    "timestamp": "2024-02-16T15:22:26",
+    "notes": "Synthetic judol sample — keywords: situs judi, deposit minimal"
+  },
+  {
+    "id": 49,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Pasar saham Indonesia ditutup menguat 0.8% hari ini didorong sektor perbankan. Demikian informasi yang dapat kami sampaikan.",
+    "fake_url": "https://berita-palsu-86.example.com/artikel/2713",
+    "fake_contact": null,
+    "timestamp": "2024-03-23T10:26:44",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 50,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Gempa besar 9.0 SR akan melanda Jakarta besok pagi menurut BMKG rahasia. jangan sampai dihapus, segera sebarkan ke keluarga. (Diterima via pesan berantai) Info penting, viral jangan diabaikan. s.id/menteri-mundur-fakta",
+    "fake_url": "https://s.id/menteri-mundur-fakta",
+    "fake_contact": null,
+    "timestamp": "2024-10-08T01:29:05",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 51,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Sinyal 5G terbukti secara ilmiah menyebabkan kanker otak. viral jangan diabaikan, sebarkan agar warga tahu. (Diterima via pesan berantai) SEGERA SEBARKAN!!! s.id/uanggratusbri",
+    "fake_url": "https://s.id/uanggratusbri",
+    "fake_contact": null,
+    "timestamp": "2024-07-25T16:52:00",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 52,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Slot paling gacor ada di PokerKingdomID! Togel online dan RTP tinggi terbaik 2024. Saldo langsung masuk ke rekening Anda dalam 5 menit. Grup: chat.whatsapp.com/Mn0PqRsTuVwXy Link: http://betmaster88.net/join?ref=pbjek5",
+    "fake_url": "http://betmaster88.net/join?ref=pbjek5",
+    "fake_contact": "Grup: chat.whatsapp.com/Mn0PqRsTuVwXy",
+    "timestamp": "2024-09-05T03:01:40",
+    "notes": "Synthetic judol sample — keywords: togel online, RTP tinggi"
+  },
+  {
+    "id": 53,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Withdraw instant cuma di JackpotSlot88! Casino online dan withdraw cepat terbaik 2024. Withdraw 24 jam tanpa potongan. Daftar sekarang! Hubungi WA: +6282112233445 Link: http://scattervip.xyz/daftar?ref=i4e8xf",
+    "fake_url": "http://scattervip.xyz/daftar?ref=i4e8xf",
+    "fake_contact": "Hubungi WA: +6282112233445",
+    "timestamp": "2024-05-29T16:45:17",
+    "notes": "Synthetic judol sample — keywords: casino online, withdraw cepat"
+  },
+  {
+    "id": 54,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "url",
+    "text": "http://scattervip.xyz/scatter-hitam?ref=9itn7s55",
+    "fake_url": "http://scattervip.xyz/scatter-hitam?ref=9itn7s55",
+    "fake_contact": null,
+    "timestamp": "2024-05-21T13:21:59",
+    "notes": "Synthetic URL judol sample — gambling domain pattern"
+  },
+  {
+    "id": 55,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Konferensi teknologi internasional akan dihadiri lebih dari 50 pembicara dari 20 negara.",
+    "fake_url": "https://berita-palsu-35.example.com/artikel/1042",
+    "fake_contact": null,
+    "timestamp": "2024-05-24T23:19:53",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 56,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Pengumuman pemenang lomba desain poster nasional akan disampaikan pada Rabu mendatang.",
+    "fake_url": "https://berita-palsu-85.example.com/artikel/9022",
+    "fake_contact": null,
+    "timestamp": "2024-03-17T14:34:30",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 57,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "BOCORAN pola hari ini dari BandarSlotPro! Withdraw cepat dan bandar togel terbaik 2024. Live casino 24 jam non-stop, dealer cantik siap melayani. Link: http://pokerkingid.info/login?ref=9in4ol",
+    "fake_url": "http://pokerkingid.info/login?ref=9in4ol",
+    "fake_contact": null,
+    "timestamp": "2024-08-30T22:58:51",
+    "notes": "Synthetic judol sample — keywords: withdraw cepat, bandar togel"
+  },
+  {
+    "id": 58,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Festival budaya tahunan di Yogyakarta akan digelar selama tiga hari mulai akhir pekan ini. Pantau terus perkembangan berikutnya.",
+    "fake_url": "https://berita-palsu-85.example.com/artikel/3492",
+    "fake_contact": null,
+    "timestamp": "2024-09-10T01:08:32",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 59,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Withdraw instant cuma di BandarSlotPro! Agen slot dan bocoran slot terbaik 2024. RTP 98% hari ini. Spin gratis untuk member baru! Link: http://slotgacor99.xyz/join?ref=f58c2j",
+    "fake_url": "http://slotgacor99.xyz/join?ref=f58c2j",
+    "fake_contact": null,
+    "timestamp": "2024-11-15T22:25:41",
+    "notes": "Synthetic judol sample — keywords: agen slot, bocoran slot"
+  },
+  {
+    "id": 60,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Pemerintah menyembunyikan obat mujarab diabetes yang sudah terbukti. dokter tidak mau kasih tahu karena takut kehilangan pasien. (Diterima via pesan berantai)  rb.gy/gempa-rahasia",
+    "fake_url": "https://rb.gy/gempa-rahasia",
+    "fake_contact": null,
+    "timestamp": "2024-07-13T10:40:45",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 61,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "url",
+    "text": "https://rb.gy/gempa-rahasia",
+    "fake_url": "https://rb.gy/gempa-rahasia",
+    "fake_contact": null,
+    "timestamp": "2024-09-06T17:02:39",
+    "notes": "Synthetic URL hoaks sample — URL shortener used for phishing/hoaks"
+  },
+  {
+    "id": 62,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Rapat koordinasi Komdigi membahas regulasi konten digital dijadwalkan pekan depan. Masyarakat diimbau untuk tetap waspada.",
+    "fake_url": "https://berita-palsu-81.example.com/artikel/5708",
+    "fake_contact": null,
+    "timestamp": "2024-04-26T23:05:27",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 63,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Pemerintah menyembunyikan obat mujarab diabetes yang sudah terbukti. dokter tidak mau kasih tahu karena takut kehilangan pasien. (Diterima via WhatsApp grup keluarga) Jangan sampai dihapus. tinyurl.com/klaim-hadiah-palsu",
+    "fake_url": "https://tinyurl.com/klaim-hadiah-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-12-21T09:57:01",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 64,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Cuaca Jakarta hari ini cerah berawan. Indeks UV sedang, disarankan memakai tabir surya. Demikian informasi yang dapat kami sampaikan.",
+    "fake_url": "https://berita-palsu-8.example.com/artikel/5806",
+    "fake_contact": null,
+    "timestamp": "2024-07-02T11:27:09",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 65,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "BREAKING: Menteri mundur! Sambil nunggu berita lengkapnya, coba maxwin di SpinWinClub. Scatter hitam sudah bocor hari ini. Hubungi +6289988776655",
+    "fake_url": "http://maxwinbet.online/login?ref=gvnyru",
+    "fake_contact": "+6289988776655",
+    "timestamp": "2024-04-28T14:40:16",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 66,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Peneliti LIPI berhasil mengembangkan varietas padi tahan kekeringan baru. Demikian informasi yang dapat kami sampaikan.",
+    "fake_url": "https://berita-palsu-86.example.com/artikel/1153",
+    "fake_contact": null,
+    "timestamp": "2024-08-26T09:43:34",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 67,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Situs terpercaya GacorBetOnline! Freespin dan deposit minimal terbaik 2024. Referral teman dapat komisi 10% seumur hidup! Grup: chat.whatsapp.com/Mn0PqRsTuVwXy Link: http://scattervip.xyz/join?ref=j4hnri",
+    "fake_url": "http://scattervip.xyz/join?ref=j4hnri",
+    "fake_contact": "Grup: chat.whatsapp.com/Mn0PqRsTuVwXy",
+    "timestamp": "2024-10-19T11:36:18",
+    "notes": "Synthetic judol sample — keywords: freespin, deposit minimal"
+  },
+  {
+    "id": 68,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Agen terbaik 2024 SlotRajaMaxwin! Situs judi dan slot gacor terbaik 2024. Saldo langsung masuk ke rekening Anda dalam 5 menit. Hubungi WA: +6283321122334 Link: http://betmaster88.net/promo?ref=1i2hgj",
+    "fake_url": "http://betmaster88.net/promo?ref=1i2hgj",
+    "fake_contact": "Hubungi WA: +6283321122334",
+    "timestamp": "2024-12-03T21:53:08",
+    "notes": "Synthetic judol sample — keywords: situs judi, slot gacor"
+  },
+  {
+    "id": 69,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Gabung bersama ribuan member di SlotRajaMaxwin! Agen slot dan togel online terbaik 2024. Jackpot maxwin menanti Anda. Jangan sampai ketinggalan! Grup: chat.whatsapp.com/Mn0PqRsTuVwXy Link: http://maxwinbet.online/daftar?ref=6loh25",
+    "fake_url": "http://maxwinbet.online/daftar?ref=6loh25",
+    "fake_contact": "Grup: chat.whatsapp.com/Mn0PqRsTuVwXy",
+    "timestamp": "2024-07-06T16:32:58",
+    "notes": "Synthetic judol sample — keywords: agen slot, togel online"
+  },
+  {
+    "id": 70,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Agen terbaik 2024 TogelJaya99! Poker online dan casino online terbaik 2024. Jackpot maxwin menanti Anda. Jangan sampai ketinggalan! Grup: chat.whatsapp.com/AbCdEfGhIjKlM Link: http://betmaster88.net/daftar?ref=f84098",
+    "fake_url": "http://betmaster88.net/daftar?ref=f84098",
+    "fake_contact": "Grup: chat.whatsapp.com/AbCdEfGhIjKlM",
+    "timestamp": "2024-10-12T11:05:50",
+    "notes": "Synthetic judol sample — keywords: poker online, casino online"
+  },
+  {
+    "id": 71,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Info RTP live SlotRajaMaxwin! Withdraw cepat dan bocoran slot terbaik 2024. Jackpot maxwin menanti Anda. Jangan sampai ketinggalan! Link: http://pokerkingid.info/join?ref=0jnwny",
+    "fake_url": "http://pokerkingid.info/join?ref=0jnwny",
+    "fake_contact": null,
+    "timestamp": "2024-08-29T00:39:56",
+    "notes": "Synthetic judol sample — keywords: withdraw cepat, bocoran slot"
+  },
+  {
+    "id": 72,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "url",
+    "text": "http://spinwin99.online/promo?ref=6hc36kof",
+    "fake_url": "http://spinwin99.online/promo?ref=6hc36kof",
+    "fake_contact": null,
+    "timestamp": "2024-01-20T09:31:07",
+    "notes": "Synthetic URL judol sample — gambling domain pattern"
+  },
+  {
+    "id": 73,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "INFO PENTING!!! Pemerintah menyembunyikan situs slot gacor yang sudah terbukti menghasilkan. Daftar sekarang di JackpotSlot88 dan klaim bonus new member 100%! Segera sebarkan ke semua grup sebelum dihapus!",
+    "fake_url": "http://scattervip.xyz/bonus?ref=n8ztv0",
+    "fake_contact": "+6282112233445",
+    "timestamp": "2024-07-31T20:06:53",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 74,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Maxwin guaranteed di BetMasterID! Situs judi dan togel online terbaik 2024. Saldo langsung masuk ke rekening Anda dalam 5 menit. Grup: chat.whatsapp.com/AbCdEfGhIjKlM Link: http://betmaster88.net/bonus?ref=84dyt9",
+    "fake_url": "http://betmaster88.net/bonus?ref=84dyt9",
+    "fake_contact": "Grup: chat.whatsapp.com/AbCdEfGhIjKlM",
+    "timestamp": "2024-07-02T01:25:17",
+    "notes": "Synthetic judol sample — keywords: situs judi, togel online"
+  },
+  {
+    "id": 75,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Tim nasional Indonesia berhasil melaju ke babak final turnamen sepak bola Asia Tenggara. Informasi lebih lanjut tersedia di situs resmi.",
+    "fake_url": "https://berita-palsu-59.example.com/artikel/2501",
+    "fake_contact": null,
+    "timestamp": "2024-12-05T06:41:40",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 76,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Kabar mengejutkan: menteri kabinet mengundurkan diri massal. breaking, pemerintah menyembunyikan fakta ini dari publik. (Diterima via WhatsApp grup keluarga) Forward ke semua grup sekarang! bit.ly/subsidi-langsung-2024",
+    "fake_url": "https://bit.ly/subsidi-langsung-2024",
+    "fake_contact": null,
+    "timestamp": "2024-05-04T04:50:36",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 77,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "url",
+    "text": "http://jackpotslot.site/daftar?ref=3tv3i12v",
+    "fake_url": "http://jackpotslot.site/daftar?ref=3tv3i12v",
+    "fake_contact": null,
+    "timestamp": "2024-05-21T04:08:34",
+    "notes": "Synthetic URL judol sample — gambling domain pattern"
+  },
+  {
+    "id": 78,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Subsidi langsung cair Rp3 juta, daftar sekarang sebelum kuota habis. konfirmasi data anda sekarang sebelum 24 jam. (Diterima via broadcast tidak dikenal) SEGERA SEBARKAN!!! bit.ly/subsidi-langsung-2024",
+    "fake_url": "https://bit.ly/subsidi-langsung-2024",
+    "fake_contact": null,
+    "timestamp": "2024-03-08T00:22:50",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 79,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Link resmi BetMasterID! Slot gacor dan jackpot terbaik 2024. Freespin tanpa deposit khusus member baru. Klaim sekarang! Grup: chat.whatsapp.com/AbCdEfGhIjKlM Link: http://maxwinbet.online/join?ref=pecqnv",
+    "fake_url": "http://maxwinbet.online/join?ref=pecqnv",
+    "fake_contact": "Grup: chat.whatsapp.com/AbCdEfGhIjKlM",
+    "timestamp": "2024-08-19T16:14:39",
+    "notes": "Synthetic judol sample — keywords: slot gacor, jackpot"
+  },
+  {
+    "id": 80,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Daftar sekarang di SpinWinClub! Agen slot dan slot gacor terbaik 2024. Jackpot maxwin menanti Anda. Jangan sampai ketinggalan! Hubungi WA: +6281987654321 Link: http://scattervip.xyz/bonus?ref=yr6ccv",
+    "fake_url": "http://scattervip.xyz/bonus?ref=yr6ccv",
+    "fake_contact": "Hubungi WA: +6281987654321",
+    "timestamp": "2024-02-03T04:17:39",
+    "notes": "Synthetic judol sample — keywords: agen slot, slot gacor"
+  },
+  {
+    "id": 81,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Menang undian berhadiah mobil, hadiah menunggu anda di kantor pusat. hubungi kami segera untuk klaim hadiah sebelum kadaluarsa. (Diterima via forward dari tetangga) Forward ke semua grup sekarang! bit.ly/bri-resmi-palsu",
+    "fake_url": "https://bit.ly/bri-resmi-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-07-14T19:33:18",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 82,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Maxwin guaranteed di SpinWinClub! Taruhan bola dan bocoran slot terbaik 2024. Domino QQ & BandarQQ tersedia. Main kapan saja dimana saja. Hubungi WA: +6282112233445 Link: http://jackpotslot.site/bonus?ref=qimqod",
+    "fake_url": "http://jackpotslot.site/bonus?ref=qimqod",
+    "fake_contact": "Hubungi WA: +6282112233445",
+    "timestamp": "2024-08-06T10:42:16",
+    "notes": "Synthetic judol sample — keywords: taruhan bola, bocoran slot"
+  },
+  {
+    "id": 83,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Sinyal 5G terbukti secara ilmiah menyebabkan kanker otak. viral jangan diabaikan, sebarkan agar warga tahu. (Diterima via broadcast tidak dikenal) Info penting, viral jangan diabaikan. s.id/menteri-mundur-fakta",
+    "fake_url": "https://s.id/menteri-mundur-fakta",
+    "fake_contact": null,
+    "timestamp": "2024-02-04T02:53:05",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 84,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "INFO PENTING!!! Pemerintah menyembunyikan situs slot gacor yang sudah terbukti menghasilkan. Daftar sekarang di CasinoOnlineTop dan klaim bonus new member 100%! Segera sebarkan ke semua grup sebelum dihapus!",
+    "fake_url": "http://pokerkingid.info/login?ref=uvulem",
+    "fake_contact": "+6282345600002",
+    "timestamp": "2024-12-06T13:55:58",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 85,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Akun anda akan diblokir dalam 24 jam jika tidak konfirmasi data. kami butuh informasi anda untuk verifikasi ulang keamanan akun. (Diterima via WhatsApp grup keluarga)  s.id/uanggratusbri",
+    "fake_url": "https://s.id/uanggratusbri",
+    "fake_contact": null,
+    "timestamp": "2024-06-08T11:06:36",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 86,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Slot paling gacor ada di JackpotSlot88! Poker online dan pola slot terbaik 2024. Withdraw 24 jam tanpa potongan. Daftar sekarang! Hubungi WA: +6281122334455 Link: http://spinwin99.online/promo?ref=ekipu1",
+    "fake_url": "http://spinwin99.online/promo?ref=ekipu1",
+    "fake_contact": "Hubungi WA: +6281122334455",
+    "timestamp": "2024-11-14T19:43:41",
+    "notes": "Synthetic judol sample — keywords: poker online, pola slot"
+  },
+  {
+    "id": 87,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "url",
+    "text": "https://bit.ly/bri-resmi-palsu",
+    "fake_url": "https://bit.ly/bri-resmi-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-01-14T19:59:42",
+    "notes": "Synthetic URL hoaks sample — URL shortener used for phishing/hoaks"
+  },
+  {
+    "id": 88,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Akun anda akan diblokir dalam 24 jam jika tidak konfirmasi data. kami butuh informasi anda untuk verifikasi ulang keamanan akun. (Diterima via pesan berantai) Jangan sampai dihapus. bit.ly/subsidi-langsung-2024",
+    "fake_url": "https://bit.ly/subsidi-langsung-2024",
+    "fake_contact": null,
+    "timestamp": "2024-05-19T22:48:19",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 89,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "BOCORAN pola hari ini dari BandarSlotPro! Jackpot dan maxwin terbaik 2024. Bonus new member 100%! Minimal deposit 10rb. Link: http://togeljaya88.net/login?ref=08dtnq",
+    "fake_url": "http://togeljaya88.net/login?ref=08dtnq",
+    "fake_contact": null,
+    "timestamp": "2024-03-21T11:19:46",
+    "notes": "Synthetic judol sample — keywords: jackpot, maxwin"
+  },
+  {
+    "id": 90,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "BOCORAN pola hari ini dari BetMasterID! Scatter hitam dan togel online terbaik 2024. Domino QQ & BandarQQ tersedia. Main kapan saja dimana saja. Telegram: t.me/bocoran_maxwin Link: http://bandartogel.site/daftar?ref=yjxrpj",
+    "fake_url": "http://bandartogel.site/daftar?ref=yjxrpj",
+    "fake_contact": "Telegram: t.me/bocoran_maxwin",
+    "timestamp": "2024-09-19T03:22:27",
+    "notes": "Synthetic judol sample — keywords: scatter hitam, togel online"
+  },
+  {
+    "id": 91,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Gabung bersama ribuan member di ScatterHitamVIP! Poker online dan daftar slot terbaik 2024. Domino QQ & BandarQQ tersedia. Main kapan saja dimana saja. Grup: chat.whatsapp.com/AbCdEfGhIjKlM Link: http://jackpotslot.site/bonus?ref=9bh811",
+    "fake_url": "http://jackpotslot.site/bonus?ref=9bh811",
+    "fake_contact": "Grup: chat.whatsapp.com/AbCdEfGhIjKlM",
+    "timestamp": "2024-05-28T10:07:00",
+    "notes": "Synthetic judol sample — keywords: poker online, daftar slot"
+  },
+  {
+    "id": 92,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Peneliti LIPI berhasil mengembangkan varietas padi tahan kekeringan baru. Pantau terus perkembangan berikutnya.",
+    "fake_url": "https://berita-palsu-23.example.com/artikel/3116",
+    "fake_contact": null,
+    "timestamp": "2024-07-13T17:45:14",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 93,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Jadwal kereta commuter line Jakarta diperpanjang hingga pukul 24.00 mulai bulan depan.",
+    "fake_url": "https://berita-palsu-86.example.com/artikel/6802",
+    "fake_contact": null,
+    "timestamp": "2024-02-06T12:55:47",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 94,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Vaksin baru mengandung chip mikro yang bisa melacak warga. segera sebarkan ke semua grup agar tidak terkena!. (Diterima via akun anonim) Info penting, viral jangan diabaikan. bit.ly/subsidi-langsung-2024",
+    "fake_url": "https://bit.ly/subsidi-langsung-2024",
+    "fake_contact": null,
+    "timestamp": "2024-02-09T10:36:27",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 95,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Withdraw instant cuma di CasinoOnlineTop! Casino online dan bocoran slot terbaik 2024. Saldo langsung masuk ke rekening Anda dalam 5 menit. Link: http://slotgacor99.xyz/promo?ref=g8qynp",
+    "fake_url": "http://slotgacor99.xyz/promo?ref=g8qynp",
+    "fake_contact": null,
+    "timestamp": "2024-02-24T07:27:37",
+    "notes": "Synthetic judol sample — keywords: casino online, bocoran slot"
+  },
+  {
+    "id": 96,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Obat herbal ini sembuhkan kanker dalam 7 hari, satu-satunya cara alami. dokter tidak mau kasih tahu karena persaingan bisnis farmasi. (Diterima via forward dari tetangga) Info penting, viral jangan diabaikan. bit.ly/subsidi-langsung-2024",
+    "fake_url": "https://bit.ly/subsidi-langsung-2024",
+    "fake_contact": null,
+    "timestamp": "2024-06-07T23:21:14",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 97,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "url",
+    "text": "https://s.id/uanggratusbri",
+    "fake_url": "https://s.id/uanggratusbri",
+    "fake_contact": null,
+    "timestamp": "2024-03-27T02:32:40",
+    "notes": "Synthetic URL hoaks sample — URL shortener used for phishing/hoaks"
+  },
+  {
+    "id": 98,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Pemerintah menyembunyikan obat mujarab diabetes yang sudah terbukti. dokter tidak mau kasih tahu karena takut kehilangan pasien. (Diterima via forward dari tetangga) Jangan sampai dihapus. bit.ly/bri-resmi-palsu",
+    "fake_url": "https://bit.ly/bri-resmi-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-06-27T11:46:52",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 99,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "url",
+    "text": "https://s.id/menteri-mundur-fakta",
+    "fake_url": "https://s.id/menteri-mundur-fakta",
+    "fake_contact": null,
+    "timestamp": "2024-03-16T07:06:09",
+    "notes": "Synthetic URL hoaks sample — URL shortener used for phishing/hoaks"
+  },
+  {
+    "id": 100,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Hadiah menunggu anda! Menang undian dan dapatkan jackpot slot online di JackpotSlot88. Klik link sebelum dihapus: bit.ly/bri-resmi-palsu. Withdraw cepat, deposit minimal 10rb.",
+    "fake_url": "http://maxwinbet.online/join?ref=c8wquu",
+    "fake_contact": "+6283456700003",
+    "timestamp": "2024-12-14T18:41:40",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 101,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Withdraw instant cuma di BandarSlotPro! Maxwin dan agen slot terbaik 2024. Freespin tanpa deposit khusus member baru. Klaim sekarang! Hubungi WA: +6281987654321 Link: http://betmaster88.net/join?ref=kjcslq",
+    "fake_url": "http://betmaster88.net/join?ref=kjcslq",
+    "fake_contact": "Hubungi WA: +6281987654321",
+    "timestamp": "2024-01-30T11:53:18",
+    "notes": "Synthetic judol sample — keywords: maxwin, agen slot"
+  },
+  {
+    "id": 102,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Rapat koordinasi Komdigi membahas regulasi konten digital dijadwalkan pekan depan. Informasi lebih lanjut tersedia di situs resmi.",
+    "fake_url": "https://berita-palsu-79.example.com/artikel/9307",
+    "fake_contact": null,
+    "timestamp": "2024-07-15T14:37:35",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 103,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Konferensi teknologi internasional akan dihadiri lebih dari 50 pembicara dari 20 negara. Informasi lebih lanjut tersedia di situs resmi.",
+    "fake_url": "https://berita-palsu-58.example.com/artikel/4084",
+    "fake_contact": null,
+    "timestamp": "2024-06-13T19:30:32",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 104,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "BREAKING: Presiden mengundurkan diri tengah malam tadi. info penting jangan sampai terlewat, forward ke semua kontak. (Diterima via WhatsApp grup keluarga) SEGERA SEBARKAN!!! tinyurl.com/klaim-hadiah-palsu",
+    "fake_url": "https://tinyurl.com/klaim-hadiah-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-06-24T22:05:32",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 105,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Situs terpercaya SlotRajaMaxwin! Agen slot dan bonus new member terbaik 2024. Pola scatter hitam hari ini sudah bocor ke grup VIP. Telegram: t.me/togelonline88 Link: http://pokerkingid.info/promo?ref=n1ybwm",
+    "fake_url": "http://pokerkingid.info/promo?ref=n1ybwm",
+    "fake_contact": "Telegram: t.me/togelonline88",
+    "timestamp": "2024-06-17T03:35:43",
+    "notes": "Synthetic judol sample — keywords: agen slot, bonus new member"
+  },
+  {
+    "id": 106,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Festival budaya tahunan di Yogyakarta akan digelar selama tiga hari mulai akhir pekan ini. Demikian informasi yang dapat kami sampaikan.",
+    "fake_url": "https://berita-palsu-33.example.com/artikel/3463",
+    "fake_contact": null,
+    "timestamp": "2024-06-19T02:37:42",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 107,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Situs terpercaya BandarSlotPro! Bandar togel dan maxwin terbaik 2024. Jackpot maxwin menanti Anda. Jangan sampai ketinggalan! Hubungi WA: +6285678900005 Link: http://spinwin99.online/bonus?ref=xlez89",
+    "fake_url": "http://spinwin99.online/bonus?ref=xlez89",
+    "fake_contact": "Hubungi WA: +6285678900005",
+    "timestamp": "2024-09-26T02:41:42",
+    "notes": "Synthetic judol sample — keywords: bandar togel, maxwin"
+  },
+  {
+    "id": 108,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Obat herbal ini sembuhkan kanker dalam 7 hari, satu-satunya cara alami. dokter tidak mau kasih tahu karena persaingan bisnis farmasi. (Diterima via forward dari tetangga) SEGERA SEBARKAN!!! s.id/uanggratusbri",
+    "fake_url": "https://s.id/uanggratusbri",
+    "fake_contact": null,
+    "timestamp": "2024-07-04T09:11:13",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 109,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Sinyal 5G terbukti secara ilmiah menyebabkan kanker otak. viral jangan diabaikan, sebarkan agar warga tahu. (Diterima via akun anonim) Jangan sampai dihapus. bit.ly/vaksin-chip-fakta",
+    "fake_url": "https://bit.ly/vaksin-chip-fakta",
+    "fake_contact": null,
+    "timestamp": "2024-03-11T04:04:18",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 110,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "url",
+    "text": "http://togeljaya88.net/bocoran-slot?ref=145bm1en",
+    "fake_url": "http://togeljaya88.net/bocoran-slot?ref=145bm1en",
+    "fake_contact": null,
+    "timestamp": "2024-03-24T05:53:44",
+    "notes": "Synthetic URL judol sample — gambling domain pattern"
+  },
+  {
+    "id": 111,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "BREAKING: Menteri mundur! Sambil nunggu berita lengkapnya, coba maxwin di PokerKingdomID. Scatter hitam sudah bocor hari ini. Hubungi +6281234500001",
+    "fake_url": "http://pokerkingid.info/join?ref=z8v12i",
+    "fake_contact": "+6281234500001",
+    "timestamp": "2024-05-02T09:51:50",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 112,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Maxwin guaranteed di JackpotSlot88! Deposit minimal dan agen slot terbaik 2024. Freespin tanpa deposit khusus member baru. Klaim sekarang! Link: http://casinopro.live/bonus?ref=spfhv5",
+    "fake_url": "http://casinopro.live/bonus?ref=spfhv5",
+    "fake_contact": null,
+    "timestamp": "2024-01-27T20:30:55",
+    "notes": "Synthetic judol sample — keywords: deposit minimal, agen slot"
+  },
+  {
+    "id": 113,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Sinyal 5G terbukti secara ilmiah menyebabkan kanker otak. viral jangan diabaikan, sebarkan agar warga tahu. (Diterima via forward dari tetangga)  bit.ly/subsidi-langsung-2024",
+    "fake_url": "https://bit.ly/subsidi-langsung-2024",
+    "fake_contact": null,
+    "timestamp": "2024-03-04T09:05:48",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 114,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Situs terpercaya ScatterHitamVIP! Daftar slot dan maxwin terbaik 2024. Referral teman dapat komisi 10% seumur hidup! Link: http://togeljaya88.net/login?ref=357oon",
+    "fake_url": "http://togeljaya88.net/login?ref=357oon",
+    "fake_contact": null,
+    "timestamp": "2024-07-16T02:23:14",
+    "notes": "Synthetic judol sample — keywords: daftar slot, maxwin"
+  },
+  {
+    "id": 115,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "url",
+    "text": "http://slotgacor99.xyz/promo?ref=74x2ek3z",
+    "fake_url": "http://slotgacor99.xyz/promo?ref=74x2ek3z",
+    "fake_contact": null,
+    "timestamp": "2024-03-12T22:30:28",
+    "notes": "Synthetic URL judol sample — gambling domain pattern"
+  },
+  {
+    "id": 116,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "INFO PENTING!!! Pemerintah menyembunyikan situs slot gacor yang sudah terbukti menghasilkan. Daftar sekarang di GacorBetOnline dan klaim bonus new member 100%! Segera sebarkan ke semua grup sebelum dihapus!",
+    "fake_url": "http://jackpotslot.site/login?ref=t0sekk",
+    "fake_contact": "+6281234500001",
+    "timestamp": "2024-01-25T07:26:40",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 117,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Withdraw instant cuma di PokerKingdomID! Bocoran slot dan poker online terbaik 2024. RTP 98% hari ini. Spin gratis untuk member baru! Hubungi WA: +6282112233445 Link: http://bandartogel.site/login?ref=zkamug",
+    "fake_url": "http://bandartogel.site/login?ref=zkamug",
+    "fake_contact": "Hubungi WA: +6282112233445",
+    "timestamp": "2024-12-08T02:33:23",
+    "notes": "Synthetic judol sample — keywords: bocoran slot, poker online"
+  },
+  {
+    "id": 118,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Rapat koordinasi Komdigi membahas regulasi konten digital dijadwalkan pekan depan.",
+    "fake_url": "https://berita-palsu-70.example.com/artikel/9312",
+    "fake_contact": null,
+    "timestamp": "2024-09-16T17:01:24",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 119,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Laporan kualitas udara menunjukkan perbaikan signifikan di kawasan industri Bekasi. Pantau terus perkembangan berikutnya.",
+    "fake_url": "https://berita-palsu-6.example.com/artikel/7338",
+    "fake_contact": null,
+    "timestamp": "2024-07-10T08:47:01",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 120,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "BOCORAN pola hari ini dari GacorBetOnline! Pola slot dan bocoran slot terbaik 2024. Freespin tanpa deposit khusus member baru. Klaim sekarang! Grup: chat.whatsapp.com/AbCdEfGhIjKlM Link: http://slotgacor99.xyz/promo?ref=t3g2qz",
+    "fake_url": "http://slotgacor99.xyz/promo?ref=t3g2qz",
+    "fake_contact": "Grup: chat.whatsapp.com/AbCdEfGhIjKlM",
+    "timestamp": "2024-11-19T05:51:08",
+    "notes": "Synthetic judol sample — keywords: pola slot, bocoran slot"
+  },
+  {
+    "id": 121,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Rapat koordinasi Komdigi membahas regulasi konten digital dijadwalkan pekan depan. Pantau terus perkembangan berikutnya.",
+    "fake_url": "https://berita-palsu-5.example.com/artikel/5807",
+    "fake_contact": null,
+    "timestamp": "2024-04-13T01:50:12",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 122,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Vaksin baru mengandung chip mikro yang bisa melacak warga. segera sebarkan ke semua grup agar tidak terkena!. (Diterima via pesan berantai)  s.id/uanggratusbri",
+    "fake_url": "https://s.id/uanggratusbri",
+    "fake_contact": null,
+    "timestamp": "2024-07-22T17:30:16",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 123,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Cuaca Jakarta hari ini cerah berawan. Indeks UV sedang, disarankan memakai tabir surya. Masyarakat diimbau untuk tetap waspada.",
+    "fake_url": "https://berita-palsu-37.example.com/artikel/6848",
+    "fake_contact": null,
+    "timestamp": "2024-01-25T20:21:17",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 124,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Pemerintah menyembunyikan obat mujarab diabetes yang sudah terbukti. dokter tidak mau kasih tahu karena takut kehilangan pasien. (Diterima via pesan berantai) Info penting, viral jangan diabaikan. tinyurl.com/klaim-hadiah-palsu",
+    "fake_url": "https://tinyurl.com/klaim-hadiah-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-08-13T12:21:11",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 125,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Maxwin guaranteed di PokerKingdomID! Daftar slot dan situs judi terbaik 2024. Freespin tanpa deposit khusus member baru. Klaim sekarang! Hubungi WA: +6289988776655 Link: http://togeljaya88.net/bonus?ref=v3tlcx",
+    "fake_url": "http://togeljaya88.net/bonus?ref=v3tlcx",
+    "fake_contact": "Hubungi WA: +6289988776655",
+    "timestamp": "2024-06-05T14:38:45",
+    "notes": "Synthetic judol sample — keywords: daftar slot, situs judi"
+  },
+  {
+    "id": 126,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Info RTP live TogelJaya99! Freespin dan agen slot terbaik 2024. Referral teman dapat komisi 10% seumur hidup! Hubungi WA: +6281122334455 Link: http://bandartogel.site/bonus?ref=j98cwn",
+    "fake_url": "http://bandartogel.site/bonus?ref=j98cwn",
+    "fake_contact": "Hubungi WA: +6281122334455",
+    "timestamp": "2024-12-13T05:01:09",
+    "notes": "Synthetic judol sample — keywords: freespin, agen slot"
+  },
+  {
+    "id": 127,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Withdraw instant cuma di PokerKingdomID! Maxwin dan scatter hitam terbaik 2024. Bonus new member 100%! Minimal deposit 10rb. Telegram: t.me/togelonline88 Link: http://pokerkingid.info/bonus?ref=8bfqnp",
+    "fake_url": "http://pokerkingid.info/bonus?ref=8bfqnp",
+    "fake_contact": "Telegram: t.me/togelonline88",
+    "timestamp": "2024-02-09T18:08:33",
+    "notes": "Synthetic judol sample — keywords: maxwin, scatter hitam"
+  },
+  {
+    "id": 128,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "url",
+    "text": "http://pokerkingid.info/scatter-hitam?ref=lk8ags6e",
+    "fake_url": "http://pokerkingid.info/scatter-hitam?ref=lk8ags6e",
+    "fake_contact": null,
+    "timestamp": "2024-05-13T22:28:13",
+    "notes": "Synthetic URL judol sample — gambling domain pattern"
+  },
+  {
+    "id": 129,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Hadiah menunggu anda! Menang undian dan dapatkan jackpot slot online di PokerKingdomID. Klik link sebelum dihapus: bit.ly/subsidi-langsung-2024. Withdraw cepat, deposit minimal 10rb.",
+    "fake_url": "http://maxwinbet.online/daftar?ref=q6qdy4",
+    "fake_contact": "+6284567800004",
+    "timestamp": "2024-06-12T21:22:45",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 130,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "INFO PENTING!!! Pemerintah menyembunyikan situs slot gacor yang sudah terbukti menghasilkan. Daftar sekarang di SpinWinClub dan klaim bonus new member 100%! Segera sebarkan ke semua grup sebelum dihapus!",
+    "fake_url": "http://casinopro.live/login?ref=z7w2se",
+    "fake_contact": "+6282112233445",
+    "timestamp": "2024-04-12T04:15:50",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 131,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Maxwin guaranteed di SlotRajaMaxwin! Withdraw cepat dan deposit minimal terbaik 2024. Freespin tanpa deposit khusus member baru. Klaim sekarang! Grup: chat.whatsapp.com/XyZaBcDeFgHiJ Link: http://spinwin99.online/login?ref=wdl9zs",
+    "fake_url": "http://spinwin99.online/login?ref=wdl9zs",
+    "fake_contact": "Grup: chat.whatsapp.com/XyZaBcDeFgHiJ",
+    "timestamp": "2024-07-28T18:04:08",
+    "notes": "Synthetic judol sample — keywords: withdraw cepat, deposit minimal"
+  },
+  {
+    "id": 132,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "BOCORAN pola hari ini dari GacorBetOnline! Agen slot dan daftar slot terbaik 2024. Referral teman dapat komisi 10% seumur hidup! Grup: chat.whatsapp.com/AbCdEfGhIjKlM Link: http://spinwin99.online/join?ref=v1es53",
+    "fake_url": "http://spinwin99.online/join?ref=v1es53",
+    "fake_contact": "Grup: chat.whatsapp.com/AbCdEfGhIjKlM",
+    "timestamp": "2024-09-22T04:19:10",
+    "notes": "Synthetic judol sample — keywords: agen slot, daftar slot"
+  },
+  {
+    "id": 133,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "BREAKING: Menteri mundur! Sambil nunggu berita lengkapnya, coba maxwin di BandarSlotPro. Scatter hitam sudah bocor hari ini. Hubungi +6284567800004",
+    "fake_url": "http://spinwin99.online/promo?ref=4jwtek",
+    "fake_contact": "+6284567800004",
+    "timestamp": "2024-09-30T02:32:41",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 134,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "url",
+    "text": "http://maxwinbet.online/bocoran-slot?ref=7fxzv4u3",
+    "fake_url": "http://maxwinbet.online/bocoran-slot?ref=7fxzv4u3",
+    "fake_contact": null,
+    "timestamp": "2024-01-15T02:02:41",
+    "notes": "Synthetic URL judol sample — gambling domain pattern"
+  },
+  {
+    "id": 135,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Withdraw instant cuma di ScatterHitamVIP! Deposit minimal dan taruhan bola terbaik 2024. Pola scatter hitam hari ini sudah bocor ke grup VIP. Hubungi WA: +6281987654321 Link: http://spinwin99.online/promo?ref=xki3oq",
+    "fake_url": "http://spinwin99.online/promo?ref=xki3oq",
+    "fake_contact": "Hubungi WA: +6281987654321",
+    "timestamp": "2024-12-18T01:10:28",
+    "notes": "Synthetic judol sample — keywords: deposit minimal, taruhan bola"
+  },
+  {
+    "id": 136,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Obat herbal ini sembuhkan kanker dalam 7 hari, satu-satunya cara alami. dokter tidak mau kasih tahu karena persaingan bisnis farmasi. (Diterima via akun anonim) Jangan sampai dihapus. tinyurl.com/klaim-hadiah-palsu",
+    "fake_url": "https://tinyurl.com/klaim-hadiah-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-06-23T19:09:20",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 137,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "BOCORAN pola hari ini dari BandarSlotPro! Maxwin dan freespin terbaik 2024. Saldo langsung masuk ke rekening Anda dalam 5 menit. Hubungi WA: +6281122334455 Link: http://jackpotslot.site/bonus?ref=eqfb85",
+    "fake_url": "http://jackpotslot.site/bonus?ref=eqfb85",
+    "fake_contact": "Hubungi WA: +6281122334455",
+    "timestamp": "2024-08-02T07:55:57",
+    "notes": "Synthetic judol sample — keywords: maxwin, freespin"
+  },
+  {
+    "id": 138,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Resep ayam bakar kecap: campurkan kecap manis, bawang putih, jahe, dan sedikit merica. Demikian informasi yang dapat kami sampaikan.",
+    "fake_url": "https://berita-palsu-74.example.com/artikel/6123",
+    "fake_contact": null,
+    "timestamp": "2024-04-07T05:31:32",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 139,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Peneliti LIPI berhasil mengembangkan varietas padi tahan kekeringan baru. Pantau terus perkembangan berikutnya.",
+    "fake_url": "https://berita-palsu-40.example.com/artikel/9148",
+    "fake_contact": null,
+    "timestamp": "2024-01-12T02:25:32",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 140,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Maxwin guaranteed di JackpotSlot88! Deposit minimal dan freespin terbaik 2024. Pola scatter hitam hari ini sudah bocor ke grup VIP. Hubungi WA: +6281234500001 Link: http://casinopro.live/bonus?ref=v4ykad",
+    "fake_url": "http://casinopro.live/bonus?ref=v4ykad",
+    "fake_contact": "Hubungi WA: +6281234500001",
+    "timestamp": "2024-03-09T08:46:23",
+    "notes": "Synthetic judol sample — keywords: deposit minimal, freespin"
+  },
+  {
+    "id": 141,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Obat herbal ini sembuhkan kanker dalam 7 hari, satu-satunya cara alami. dokter tidak mau kasih tahu karena persaingan bisnis farmasi. (Diterima via pesan berantai) Info penting, viral jangan diabaikan. bit.ly/subsidi-langsung-2024",
+    "fake_url": "https://bit.ly/subsidi-langsung-2024",
+    "fake_contact": null,
+    "timestamp": "2024-01-27T18:35:12",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 142,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Sinyal 5G terbukti secara ilmiah menyebabkan kanker otak. viral jangan diabaikan, sebarkan agar warga tahu. (Diterima via forward dari tetangga) SEGERA SEBARKAN!!! s.id/uanggratusbri",
+    "fake_url": "https://s.id/uanggratusbri",
+    "fake_contact": null,
+    "timestamp": "2024-07-16T16:28:48",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 143,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Slot paling gacor ada di ScatterHitamVIP! Bonus new member dan bocoran slot terbaik 2024. Domino QQ & BandarQQ tersedia. Main kapan saja dimana saja. Telegram: t.me/slotgacor_vip Link: http://scattervip.xyz/promo?ref=2m71hs",
+    "fake_url": "http://scattervip.xyz/promo?ref=2m71hs",
+    "fake_contact": "Telegram: t.me/slotgacor_vip",
+    "timestamp": "2024-09-13T01:02:02",
+    "notes": "Synthetic judol sample — keywords: bonus new member, bocoran slot"
+  },
+  {
+    "id": 144,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "BREAKING: Menteri mundur! Sambil nunggu berita lengkapnya, coba maxwin di BandarSlotPro. Scatter hitam sudah bocor hari ini. Hubungi +6281987654321",
+    "fake_url": "http://betmaster88.net/login?ref=vslwf9",
+    "fake_contact": "+6281987654321",
+    "timestamp": "2024-06-02T18:21:32",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 145,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "BRI membagikan saldo gratis Rp500.000 kepada semua nasabah hari ini. klik link konfirmasi akun anda sekarang: bit.ly/bri-resmi-palsu. (Diterima via forward dari tetangga)  tinyurl.com/klaim-hadiah-palsu",
+    "fake_url": "https://tinyurl.com/klaim-hadiah-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-06-02T15:52:01",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 146,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "BOCORAN pola hari ini dari BandarSlotPro! Taruhan bola dan deposit minimal terbaik 2024. RTP 98% hari ini. Spin gratis untuk member baru! Grup: chat.whatsapp.com/Mn0PqRsTuVwXy Link: http://slotgacor99.xyz/info?ref=r821uz",
+    "fake_url": "http://slotgacor99.xyz/info?ref=r821uz",
+    "fake_contact": "Grup: chat.whatsapp.com/Mn0PqRsTuVwXy",
+    "timestamp": "2024-10-25T15:10:33",
+    "notes": "Synthetic judol sample — keywords: taruhan bola, deposit minimal"
+  },
+  {
+    "id": 147,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Menang undian berhadiah mobil, hadiah menunggu anda di kantor pusat. hubungi kami segera untuk klaim hadiah sebelum kadaluarsa. (Diterima via forward dari tetangga) Info penting, viral jangan diabaikan. rb.gy/gempa-rahasia",
+    "fake_url": "https://rb.gy/gempa-rahasia",
+    "fake_contact": null,
+    "timestamp": "2024-03-16T21:15:02",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 148,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Pengumuman pemenang lomba desain poster nasional akan disampaikan pada Rabu mendatang. Informasi lebih lanjut tersedia di situs resmi.",
+    "fake_url": "https://berita-palsu-25.example.com/artikel/1310",
+    "fake_contact": null,
+    "timestamp": "2024-08-13T10:26:09",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 149,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Info RTP live JackpotSlot88! Daftar slot dan poker online terbaik 2024. Saldo langsung masuk ke rekening Anda dalam 5 menit. Hubungi WA: +6283456700003 Link: http://spinwin99.online/login?ref=u9rn8q",
+    "fake_url": "http://spinwin99.online/login?ref=u9rn8q",
+    "fake_contact": "Hubungi WA: +6283456700003",
+    "timestamp": "2024-09-29T10:34:22",
+    "notes": "Synthetic judol sample — keywords: daftar slot, poker online"
+  },
+  {
+    "id": 150,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Agen terbaik 2024 BetMasterID! Rtp tinggi dan pola slot terbaik 2024. Referral teman dapat komisi 10% seumur hidup! Grup: chat.whatsapp.com/Mn0PqRsTuVwXy Link: http://casinopro.live/login?ref=791zyr",
+    "fake_url": "http://casinopro.live/login?ref=791zyr",
+    "fake_contact": "Grup: chat.whatsapp.com/Mn0PqRsTuVwXy",
+    "timestamp": "2024-09-02T11:35:59",
+    "notes": "Synthetic judol sample — keywords: RTP tinggi, pola slot"
+  },
+  {
+    "id": 151,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "url",
+    "text": "https://rb.gy/gempa-rahasia",
+    "fake_url": "https://rb.gy/gempa-rahasia",
+    "fake_contact": null,
+    "timestamp": "2024-05-20T09:07:36",
+    "notes": "Synthetic URL hoaks sample — URL shortener used for phishing/hoaks"
+  },
+  {
+    "id": 152,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Harga bahan pokok di pasar tradisional relatif stabil menjelang akhir bulan.",
+    "fake_url": "https://berita-palsu-49.example.com/artikel/7464",
+    "fake_contact": null,
+    "timestamp": "2024-06-25T04:18:02",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 153,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Subsidi langsung cair Rp3 juta, daftar sekarang sebelum kuota habis. konfirmasi data anda sekarang sebelum 24 jam. (Diterima via WhatsApp grup keluarga) Info penting, viral jangan diabaikan. s.id/uanggratusbri",
+    "fake_url": "https://s.id/uanggratusbri",
+    "fake_contact": null,
+    "timestamp": "2024-12-01T08:47:30",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 154,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Uang gratis 5 juta dari pemerintah untuk semua warga, klaim sebelum habis. klik link ini sebelum dihapus oleh pihak berwenang. (Diterima via broadcast tidak dikenal)  rb.gy/gempa-rahasia",
+    "fake_url": "https://rb.gy/gempa-rahasia",
+    "fake_contact": null,
+    "timestamp": "2024-05-18T17:44:17",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 155,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Situs terpercaya GacorBetOnline! Deposit minimal dan pola slot terbaik 2024. Domino QQ & BandarQQ tersedia. Main kapan saja dimana saja. Telegram: t.me/slotgacor_vip Link: http://spinwin99.online/login?ref=wbozd1",
+    "fake_url": "http://spinwin99.online/login?ref=wbozd1",
+    "fake_contact": "Telegram: t.me/slotgacor_vip",
+    "timestamp": "2024-01-03T17:59:10",
+    "notes": "Synthetic judol sample — keywords: deposit minimal, pola slot"
+  },
+  {
+    "id": 156,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Info RTP live PokerKingdomID! Rtp tinggi dan casino online terbaik 2024. Referral teman dapat komisi 10% seumur hidup! Grup: chat.whatsapp.com/XyZaBcDeFgHiJ Link: http://slotgacor99.xyz/daftar?ref=xi04b7",
+    "fake_url": "http://slotgacor99.xyz/daftar?ref=xi04b7",
+    "fake_contact": "Grup: chat.whatsapp.com/XyZaBcDeFgHiJ",
+    "timestamp": "2024-08-01T05:59:58",
+    "notes": "Synthetic judol sample — keywords: RTP tinggi, casino online"
+  },
+  {
+    "id": 157,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Daftar sekarang di CasinoOnlineTop! Jackpot dan casino online terbaik 2024. Referral teman dapat komisi 10% seumur hidup! Hubungi WA: +6281234500001 Link: http://casinopro.live/info?ref=v7mqxs",
+    "fake_url": "http://casinopro.live/info?ref=v7mqxs",
+    "fake_contact": "Hubungi WA: +6281234500001",
+    "timestamp": "2024-03-09T16:29:17",
+    "notes": "Synthetic judol sample — keywords: jackpot, casino online"
+  },
+  {
+    "id": 158,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Uang gratis 5 juta dari pemerintah untuk semua warga, klaim sebelum habis. klik link ini sebelum dihapus oleh pihak berwenang. (Diterima via WhatsApp grup keluarga) Jangan sampai dihapus. s.id/uanggratusbri",
+    "fake_url": "https://s.id/uanggratusbri",
+    "fake_contact": null,
+    "timestamp": "2024-08-22T20:16:45",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 159,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Situs terpercaya SlotRajaMaxwin! Casino online dan deposit minimal terbaik 2024. Freespin tanpa deposit khusus member baru. Klaim sekarang! Telegram: t.me/bocoran_maxwin Link: http://bandartogel.site/join?ref=63sdyg",
+    "fake_url": "http://bandartogel.site/join?ref=63sdyg",
+    "fake_contact": "Telegram: t.me/bocoran_maxwin",
+    "timestamp": "2024-03-12T15:20:59",
+    "notes": "Synthetic judol sample — keywords: casino online, deposit minimal"
+  },
+  {
+    "id": 160,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Link resmi SlotRajaMaxwin! Bandar togel dan pola slot terbaik 2024. Jackpot maxwin menanti Anda. Jangan sampai ketinggalan! Link: http://casinopro.live/promo?ref=k0axyc",
+    "fake_url": "http://casinopro.live/promo?ref=k0axyc",
+    "fake_contact": null,
+    "timestamp": "2024-03-01T14:19:10",
+    "notes": "Synthetic judol sample — keywords: bandar togel, pola slot"
+  },
+  {
+    "id": 161,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Info RTP live SpinWinClub! Bocoran slot dan casino online terbaik 2024. Jackpot maxwin menanti Anda. Jangan sampai ketinggalan! Grup: chat.whatsapp.com/Mn0PqRsTuVwXy Link: http://jackpotslot.site/login?ref=8rq9nz",
+    "fake_url": "http://jackpotslot.site/login?ref=8rq9nz",
+    "fake_contact": "Grup: chat.whatsapp.com/Mn0PqRsTuVwXy",
+    "timestamp": "2024-08-29T17:51:42",
+    "notes": "Synthetic judol sample — keywords: bocoran slot, casino online"
+  },
+  {
+    "id": 162,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Laporan kualitas udara menunjukkan perbaikan signifikan di kawasan industri Bekasi. Masyarakat diimbau untuk tetap waspada.",
+    "fake_url": "https://berita-palsu-98.example.com/artikel/5054",
+    "fake_contact": null,
+    "timestamp": "2024-12-14T19:55:50",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 163,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Gabung bersama ribuan member di SpinWinClub! Daftar slot dan freespin terbaik 2024. Referral teman dapat komisi 10% seumur hidup! Hubungi WA: +6283321122334 Link: http://togeljaya88.net/daftar?ref=36htf4",
+    "fake_url": "http://togeljaya88.net/daftar?ref=36htf4",
+    "fake_contact": "Hubungi WA: +6283321122334",
+    "timestamp": "2024-08-14T03:43:13",
+    "notes": "Synthetic judol sample — keywords: daftar slot, freespin"
+  },
+  {
+    "id": 164,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "url",
+    "text": "http://bandartogel.site/scatter-hitam?ref=ds3qsqcq",
+    "fake_url": "http://bandartogel.site/scatter-hitam?ref=ds3qsqcq",
+    "fake_contact": null,
+    "timestamp": "2024-06-06T23:01:25",
+    "notes": "Synthetic URL judol sample — gambling domain pattern"
+  },
+  {
+    "id": 165,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Hadiah menunggu anda! Menang undian dan dapatkan jackpot slot online di SlotRajaMaxwin. Klik link sebelum dihapus: bit.ly/bri-resmi-palsu. Withdraw cepat, deposit minimal 10rb.",
+    "fake_url": "http://togeljaya88.net/daftar?ref=pztc69",
+    "fake_contact": "+6284567800004",
+    "timestamp": "2024-08-29T01:18:26",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 166,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Situs terpercaya TogelJaya99! Freespin dan bandar togel terbaik 2024. Saldo langsung masuk ke rekening Anda dalam 5 menit. Link: http://scattervip.xyz/bonus?ref=c85e4e",
+    "fake_url": "http://scattervip.xyz/bonus?ref=c85e4e",
+    "fake_contact": null,
+    "timestamp": "2024-10-02T12:33:08",
+    "notes": "Synthetic judol sample — keywords: freespin, bandar togel"
+  },
+  {
+    "id": 167,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Link resmi SlotRajaMaxwin! Casino online dan agen slot terbaik 2024. Bonus new member 100%! Minimal deposit 10rb. Link: http://spinwin99.online/bonus?ref=3imj70",
+    "fake_url": "http://spinwin99.online/bonus?ref=3imj70",
+    "fake_contact": null,
+    "timestamp": "2024-02-27T01:51:42",
+    "notes": "Synthetic judol sample — keywords: casino online, agen slot"
+  },
+  {
+    "id": 168,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Festival budaya tahunan di Yogyakarta akan digelar selama tiga hari mulai akhir pekan ini.",
+    "fake_url": "https://berita-palsu-99.example.com/artikel/1256",
+    "fake_contact": null,
+    "timestamp": "2024-05-03T06:04:06",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 169,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Withdraw instant cuma di SlotRajaMaxwin! Bonus new member dan togel online terbaik 2024. Referral teman dapat komisi 10% seumur hidup! Telegram: t.me/slotgacor_vip Link: http://scattervip.xyz/bonus?ref=ih5csk",
+    "fake_url": "http://scattervip.xyz/bonus?ref=ih5csk",
+    "fake_contact": "Telegram: t.me/slotgacor_vip",
+    "timestamp": "2024-10-21T10:36:38",
+    "notes": "Synthetic judol sample — keywords: bonus new member, togel online"
+  },
+  {
+    "id": 170,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "BOCORAN pola hari ini dari JackpotSlot88! Maxwin dan daftar slot terbaik 2024. Jackpot maxwin menanti Anda. Jangan sampai ketinggalan! Telegram: t.me/jackpot_slot99 Link: http://casinopro.live/promo?ref=c856wp",
+    "fake_url": "http://casinopro.live/promo?ref=c856wp",
+    "fake_contact": "Telegram: t.me/jackpot_slot99",
+    "timestamp": "2024-09-10T01:22:41",
+    "notes": "Synthetic judol sample — keywords: maxwin, daftar slot"
+  },
+  {
+    "id": 171,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "url",
+    "text": "http://scattervip.xyz/bocoran-slot?ref=lofn1r4k",
+    "fake_url": "http://scattervip.xyz/bocoran-slot?ref=lofn1r4k",
+    "fake_contact": null,
+    "timestamp": "2024-12-28T04:51:29",
+    "notes": "Synthetic URL judol sample — gambling domain pattern"
+  },
+  {
+    "id": 172,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Vaksin baru mengandung chip mikro yang bisa melacak warga. segera sebarkan ke semua grup agar tidak terkena!. (Diterima via forward dari tetangga) Info penting, viral jangan diabaikan. tinyurl.com/klaim-hadiah-palsu",
+    "fake_url": "https://tinyurl.com/klaim-hadiah-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-10-12T16:08:24",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 173,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Uang gratis 5 juta dari pemerintah untuk semua warga, klaim sebelum habis. klik link ini sebelum dihapus oleh pihak berwenang. (Diterima via pesan berantai) Forward ke semua grup sekarang! bit.ly/vaksin-chip-fakta",
+    "fake_url": "https://bit.ly/vaksin-chip-fakta",
+    "fake_contact": null,
+    "timestamp": "2024-11-27T02:59:28",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 174,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Laporan kualitas udara menunjukkan perbaikan signifikan di kawasan industri Bekasi. Demikian informasi yang dapat kami sampaikan.",
+    "fake_url": "https://berita-palsu-12.example.com/artikel/9775",
+    "fake_contact": null,
+    "timestamp": "2024-04-07T01:17:24",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 175,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "INFO PENTING!!! Pemerintah menyembunyikan situs slot gacor yang sudah terbukti menghasilkan. Daftar sekarang di GacorBetOnline dan klaim bonus new member 100%! Segera sebarkan ke semua grup sebelum dihapus!",
+    "fake_url": "http://bandartogel.site/join?ref=yhh6k6",
+    "fake_contact": "+6284567800004",
+    "timestamp": "2024-04-18T06:47:07",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 176,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Maxwin guaranteed di JackpotSlot88! Rtp tinggi dan bandar togel terbaik 2024. Domino QQ & BandarQQ tersedia. Main kapan saja dimana saja. Telegram: t.me/casinovip_id Link: http://pokerkingid.info/promo?ref=ntmjsr",
+    "fake_url": "http://pokerkingid.info/promo?ref=ntmjsr",
+    "fake_contact": "Telegram: t.me/casinovip_id",
+    "timestamp": "2024-02-20T23:30:48",
+    "notes": "Synthetic judol sample — keywords: RTP tinggi, bandar togel"
+  },
+  {
+    "id": 177,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "BOCORAN pola hari ini dari JackpotSlot88! Spin gratis dan taruhan bola terbaik 2024. Freespin tanpa deposit khusus member baru. Klaim sekarang! Hubungi WA: +6283321122334 Link: http://jackpotslot.site/join?ref=fj7upf",
+    "fake_url": "http://jackpotslot.site/join?ref=fj7upf",
+    "fake_contact": "Hubungi WA: +6283321122334",
+    "timestamp": "2024-06-17T07:24:36",
+    "notes": "Synthetic judol sample — keywords: spin gratis, taruhan bola"
+  },
+  {
+    "id": 178,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Uang gratis 5 juta dari pemerintah untuk semua warga, klaim sebelum habis. klik link ini sebelum dihapus oleh pihak berwenang. (Diterima via akun anonim) Forward ke semua grup sekarang! bit.ly/bri-resmi-palsu",
+    "fake_url": "https://bit.ly/bri-resmi-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-05-11T15:46:41",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 179,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Akun anda akan diblokir dalam 24 jam jika tidak konfirmasi data. kami butuh informasi anda untuk verifikasi ulang keamanan akun. (Diterima via akun anonim) Jangan sampai dihapus. tinyurl.com/klaim-hadiah-palsu",
+    "fake_url": "https://tinyurl.com/klaim-hadiah-palsu",
+    "fake_contact": null,
+    "timestamp": "2024-06-29T05:08:46",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 180,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "BRI membagikan saldo gratis Rp500.000 kepada semua nasabah hari ini. klik link konfirmasi akun anda sekarang: bit.ly/bri-resmi-palsu. (Diterima via akun anonim)  bit.ly/vaksin-chip-fakta",
+    "fake_url": "https://bit.ly/vaksin-chip-fakta",
+    "fake_contact": null,
+    "timestamp": "2024-11-24T01:33:02",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 181,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Laporan kualitas udara menunjukkan perbaikan signifikan di kawasan industri Bekasi. Informasi lebih lanjut tersedia di situs resmi.",
+    "fake_url": "https://berita-palsu-86.example.com/artikel/1794",
+    "fake_contact": null,
+    "timestamp": "2024-01-04T13:08:53",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 182,
+    "label": "clean",
+    "label_detail": [
+      "clean"
+    ],
+    "source_type": "text",
+    "text": "Harga bahan pokok di pasar tradisional relatif stabil menjelang akhir bulan. Masyarakat diimbau untuk tetap waspada.",
+    "fake_url": "https://berita-palsu-9.example.com/artikel/3474",
+    "fake_contact": null,
+    "timestamp": "2024-01-05T06:32:29",
+    "notes": "Synthetic clean sample — no gambling or hoaks signals"
+  },
+  {
+    "id": 183,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "url",
+    "text": "https://s.id/uanggratusbri",
+    "fake_url": "https://s.id/uanggratusbri",
+    "fake_contact": null,
+    "timestamp": "2024-01-31T19:40:42",
+    "notes": "Synthetic URL hoaks sample — URL shortener used for phishing/hoaks"
+  },
+  {
+    "id": 184,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Withdraw instant cuma di PokerKingdomID! Slot gacor dan bonus new member terbaik 2024. Referral teman dapat komisi 10% seumur hidup! Link: http://slotgacor99.xyz/daftar?ref=tj9a3y",
+    "fake_url": "http://slotgacor99.xyz/daftar?ref=tj9a3y",
+    "fake_contact": null,
+    "timestamp": "2024-04-01T03:58:06",
+    "notes": "Synthetic judol sample — keywords: slot gacor, bonus new member"
+  },
+  {
+    "id": 185,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "BRI membagikan saldo gratis Rp500.000 kepada semua nasabah hari ini. klik link konfirmasi akun anda sekarang: bit.ly/bri-resmi-palsu. (Diterima via broadcast tidak dikenal) Jangan sampai dihapus. bit.ly/vaksin-chip-fakta",
+    "fake_url": "https://bit.ly/vaksin-chip-fakta",
+    "fake_contact": null,
+    "timestamp": "2024-11-13T16:16:52",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 186,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "BOCORAN pola hari ini dari ScatterHitamVIP! Scatter hitam dan freespin terbaik 2024. Saldo langsung masuk ke rekening Anda dalam 5 menit. Link: http://betmaster88.net/info?ref=izk3c9",
+    "fake_url": "http://betmaster88.net/info?ref=izk3c9",
+    "fake_contact": null,
+    "timestamp": "2024-11-28T01:05:25",
+    "notes": "Synthetic judol sample — keywords: scatter hitam, freespin"
+  },
+  {
+    "id": 187,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Obat mujarab ini juga bisa beli dari hasil maxwin slot gacor CasinoOnlineTop! RTP 98% hari ini. Dokter tidak mau kasih tahu tapi slot ini nyata kasih duit. +6282112233445",
+    "fake_url": "http://slotgacor99.xyz/join?ref=agrp2u",
+    "fake_contact": "+6282112233445",
+    "timestamp": "2024-02-18T16:58:02",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 188,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Link resmi JackpotSlot88! Poker online dan situs judi terbaik 2024. Domino QQ & BandarQQ tersedia. Main kapan saja dimana saja. Hubungi WA: +6282345600002 Link: http://casinopro.live/info?ref=ub7l8v",
+    "fake_url": "http://casinopro.live/info?ref=ub7l8v",
+    "fake_contact": "Hubungi WA: +6282345600002",
+    "timestamp": "2024-12-30T12:59:04",
+    "notes": "Synthetic judol sample — keywords: poker online, situs judi"
+  },
+  {
+    "id": 189,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Agen terbaik 2024 TogelJaya99! Pola slot dan deposit minimal terbaik 2024. Domino QQ & BandarQQ tersedia. Main kapan saja dimana saja. Link: http://spinwin99.online/promo?ref=n02yc0",
+    "fake_url": "http://spinwin99.online/promo?ref=n02yc0",
+    "fake_contact": null,
+    "timestamp": "2024-06-26T01:06:27",
+    "notes": "Synthetic judol sample — keywords: pola slot, deposit minimal"
+  },
+  {
+    "id": 190,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Uang gratis 5 juta dari pemerintah untuk semua warga, klaim sebelum habis. klik link ini sebelum dihapus oleh pihak berwenang. (Diterima via WhatsApp grup keluarga)  s.id/uanggratusbri",
+    "fake_url": "https://s.id/uanggratusbri",
+    "fake_contact": null,
+    "timestamp": "2024-11-10T19:25:49",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 191,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Sinyal 5G terbukti secara ilmiah menyebabkan kanker otak. viral jangan diabaikan, sebarkan agar warga tahu. (Diterima via WhatsApp grup keluarga) Forward ke semua grup sekarang! s.id/menteri-mundur-fakta",
+    "fake_url": "https://s.id/menteri-mundur-fakta",
+    "fake_contact": null,
+    "timestamp": "2024-08-18T15:14:22",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 192,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "Slot paling gacor ada di CasinoOnlineTop! Jackpot dan deposit minimal terbaik 2024. Saldo langsung masuk ke rekening Anda dalam 5 menit. Link: http://togeljaya88.net/info?ref=kicjn2",
+    "fake_url": "http://togeljaya88.net/info?ref=kicjn2",
+    "fake_contact": null,
+    "timestamp": "2024-03-19T23:24:20",
+    "notes": "Synthetic judol sample — keywords: jackpot, deposit minimal"
+  },
+  {
+    "id": 193,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "BOCORAN pola hari ini dari GacorBetOnline! Slot gacor dan casino online terbaik 2024. RTP 98% hari ini. Spin gratis untuk member baru! Link: http://pokerkingid.info/promo?ref=ddpusd",
+    "fake_url": "http://pokerkingid.info/promo?ref=ddpusd",
+    "fake_contact": null,
+    "timestamp": "2024-02-15T11:35:05",
+    "notes": "Synthetic judol sample — keywords: slot gacor, casino online"
+  },
+  {
+    "id": 194,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "url",
+    "text": "http://bandartogel.site/bocoran-slot?ref=25ao20u9",
+    "fake_url": "http://bandartogel.site/bocoran-slot?ref=25ao20u9",
+    "fake_contact": null,
+    "timestamp": "2024-05-04T18:33:10",
+    "notes": "Synthetic URL judol sample — gambling domain pattern"
+  },
+  {
+    "id": 195,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Menang undian berhadiah mobil, hadiah menunggu anda di kantor pusat. hubungi kami segera untuk klaim hadiah sebelum kadaluarsa. (Diterima via akun anonim) Jangan sampai dihapus. bit.ly/vaksin-chip-fakta",
+    "fake_url": "https://bit.ly/vaksin-chip-fakta",
+    "fake_contact": null,
+    "timestamp": "2024-05-17T09:17:31",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 196,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "BREAKING: Menteri mundur! Sambil nunggu berita lengkapnya, coba maxwin di GacorBetOnline. Scatter hitam sudah bocor hari ini. Hubungi +6283456700003",
+    "fake_url": "http://casinopro.live/bonus?ref=k2n7zr",
+    "fake_contact": "+6283456700003",
+    "timestamp": "2024-11-11T06:29:06",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  },
+  {
+    "id": 197,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "BREAKING: Presiden mengundurkan diri tengah malam tadi. info penting jangan sampai terlewat, forward ke semua kontak. (Diterima via pesan berantai) Info penting, viral jangan diabaikan. bit.ly/subsidi-langsung-2024",
+    "fake_url": "https://bit.ly/subsidi-langsung-2024",
+    "fake_contact": null,
+    "timestamp": "2024-06-19T19:24:51",
+    "notes": "Synthetic hoaks sample — fabricated news / phishing claim"
+  },
+  {
+    "id": 198,
+    "label": "judol",
+    "label_detail": [
+      "judol"
+    ],
+    "source_type": "text",
+    "text": "BOCORAN pola hari ini dari PokerKingdomID! Taruhan bola dan maxwin terbaik 2024. Freespin tanpa deposit khusus member baru. Klaim sekarang! Grup: chat.whatsapp.com/XyZaBcDeFgHiJ Link: http://bandartogel.site/join?ref=hl88kz",
+    "fake_url": "http://bandartogel.site/join?ref=hl88kz",
+    "fake_contact": "Grup: chat.whatsapp.com/XyZaBcDeFgHiJ",
+    "timestamp": "2024-09-08T18:50:15",
+    "notes": "Synthetic judol sample — keywords: taruhan bola, maxwin"
+  },
+  {
+    "id": 199,
+    "label": "hoaks",
+    "label_detail": [
+      "hoaks"
+    ],
+    "source_type": "url",
+    "text": "https://s.id/uanggratusbri",
+    "fake_url": "https://s.id/uanggratusbri",
+    "fake_contact": null,
+    "timestamp": "2024-07-11T08:52:50",
+    "notes": "Synthetic URL hoaks sample — URL shortener used for phishing/hoaks"
+  },
+  {
+    "id": 200,
+    "label": "mixed",
+    "label_detail": [
+      "judol",
+      "hoaks"
+    ],
+    "source_type": "text",
+    "text": "Obat mujarab ini juga bisa beli dari hasil maxwin slot gacor BandarSlotPro! RTP 98% hari ini. Dokter tidak mau kasih tahu tapi slot ini nyata kasih duit. +6282345600002",
+    "fake_url": "http://jackpotslot.site/info?ref=9g1a07",
+    "fake_contact": "+6282345600002",
+    "timestamp": "2024-04-17T14:51:18",
+    "notes": "Synthetic mixed sample — both judol and hoaks signals present"
+  }
+]
