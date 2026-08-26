@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useState, useCallback, useEffect } from 'react'
-import { api } from '../lib/api'
+import { api, SESSION_TOKEN_KEY, SESSION_USER_KEY } from '../lib/api'
 
 export type Role = 'admin' | 'operator' | 'auditor'
 
@@ -14,9 +14,6 @@ interface AuthContextValue {
   login: (username: string, password: string) => Promise<void>
   logout: () => void
 }
-
-const SESSION_TOKEN_KEY = 'auth_token'
-const SESSION_USER_KEY  = 'auth_user'
 
 const AuthContext = createContext<AuthContextValue | null>(null)
 
@@ -48,6 +45,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     const { access_token, role, username: uname } = resp.data
     sessionStorage.setItem(SESSION_TOKEN_KEY, access_token)
     sessionStorage.setItem(SESSION_USER_KEY, JSON.stringify({ username: uname, role }))
+    api.defaults.headers.common['Authorization'] = `Bearer ${access_token}`
     setToken(access_token)
     setUser({ username: uname, role })
   }, [])
@@ -55,6 +53,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const logout = useCallback(() => {
     sessionStorage.removeItem(SESSION_TOKEN_KEY)
     sessionStorage.removeItem(SESSION_USER_KEY)
+    delete api.defaults.headers.common['Authorization']
     setToken(null)
     setUser(null)
   }, [])

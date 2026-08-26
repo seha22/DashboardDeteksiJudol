@@ -4,6 +4,7 @@ import {
   LineChart, Line, Legend,
 } from 'recharts'
 import { api } from '../lib/api'
+import { useAuth } from '../context/AuthContext'
 
 interface ClassificationCount { judol: number; hoaks: number; mixed: number; clean: number }
 interface TrendPoint { date: string; total: number; judol: number; hoaks: number; mixed: number; clean: number }
@@ -17,14 +18,21 @@ const COLORS: Record<string, string> = {
 }
 
 export default function Dashboard() {
+  const { token } = useAuth()
   const [stats, setStats] = useState<StatsResponse | null>(null)
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
+    if (!token) {
+      setLoading(false)
+      return
+    }
+    setLoading(true)
     api.get<StatsResponse>('/stats/')
       .then((r) => setStats(r.data))
+      .catch(() => setStats(null))
       .finally(() => setLoading(false))
-  }, [])
+  }, [token])
 
   if (loading) return <div className="text-gray-500 text-sm">Memuat data...</div>
   if (!stats) return <div className="text-gray-500 text-sm">Gagal memuat data.</div>

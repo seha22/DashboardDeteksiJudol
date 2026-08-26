@@ -59,8 +59,7 @@ def _seed_scan(classification: str = "judol", risk_score: int = 80):
 
 def test_stats_unauthenticated(client):
     resp = client.get("/stats/")
-    # HTTPBearer returns 403 when Authorization header is absent entirely
-    assert resp.status_code in (401, 403)
+    assert resp.status_code == 401
 
 
 def test_stats_empty_db(client, operator_token):
